@@ -1,2 +1,3 @@
+## License
 
-## Aqodix
+[MIT](https://choosealicense.com/licenses/mit/)
