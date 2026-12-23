@@ -2,6 +2,7 @@ import { links } from "./data.js";
 import { getCurrentUser, login, register, logout } from "./auth.js";
 import { initCards } from "./cards.js";
 
+// ===== ЭЛЕМЕНТЫ =====
 const authScreen = document.getElementById("auth-screen");
 const site = document.getElementById("site");
 const authForm = document.getElementById("auth-form");
@@ -12,10 +13,10 @@ const currentUserEl = document.getElementById("current-user");
 const logoutBtn = document.getElementById("logout-btn");
 const cardsGrid = document.getElementById("cards-grid");
 const searchEl = document.getElementById("search");
-const filesCountEl = document.getElementById("files-count");
 
 let mode = "login";
 
+// ===== ПЕРЕКЛЮЧЕНИЕ ВКЛАДОК =====
 tabs.forEach(tab => {
   tab.addEventListener("click", () => {
     tabs.forEach(t => t.classList.remove("active"));
@@ -24,6 +25,7 @@ tabs.forEach(tab => {
   });
 });
 
+// ===== ОТПРАВКА ФОРМЫ =====
 authForm.addEventListener("submit", e => {
   e.preventDefault();
   const user = authUser.value.trim();
@@ -42,13 +44,15 @@ authForm.addEventListener("submit", e => {
   }
 });
 
+// ===== ПОКАЗ САЙТА =====
 function showSite() {
   authScreen.classList.add("hidden");
   site.classList.remove("hidden");
   currentUserEl.textContent = getCurrentUser() || "";
-  initCards(links, cardsGrid, searchEl, filesCountEl);
+  initCards(links, cardsGrid, searchEl);
 }
 
+// ===== ВЫХОД =====
 logoutBtn.addEventListener("click", () => {
   logout();
   site.classList.add("hidden");
@@ -56,6 +60,7 @@ logoutBtn.addEventListener("click", () => {
   authForm.reset();
 });
 
+// ===== ЕСЛИ УЖЕ ВОШЁЛ =====
 if (getCurrentUser()) {
   showSite();
 }
