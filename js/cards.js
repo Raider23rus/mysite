@@ -1,7 +1,6 @@
 export function initCards(links, gridEl, searchEl, countEl) {
   function render(list) {
     if (countEl) countEl.textContent = list.length;
-
     gridEl.innerHTML = list.map(item => `
       <a class="card" href="${item.url}" target="_blank" rel="noopener">
         <div class="card-thumb">${item.title.slice(0, 2).toUpperCase()}</div>
