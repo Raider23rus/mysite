@@ -1,1 +1,57 @@
+
 <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EX8 · HUB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ВЕРХНЯЯ ПАНЕЛЬ -->
+  <header class="topbar">
+    <div class="logo">EX8</div>
+    <div class="topbar-right">
+      <span id="current-user" class="current-user"></span>
+      <button id="logout-btn" class="menu-btn">LOGOUT</button>
+    </div>
+  </header>
+
+  <!-- ГЛАВНЫЙ ЭКРАН -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>DEVELOPING<br>BETTER<br>SOFTWARE</h1>
+      <p>Персональный хаб: ссылки, профили, пресеты — всё в одном месте.</p>
+      <a href="#files" class="btn-outline">BROWSE FILES ↗</a>
+    </div>
+    <div class="hero-graphic">
+      <!-- сюда можно вставить PNG/WebGL -->
+      <div class="cube"></div>
+    </div>
+  </section>
+
+  <hr class="line">
+
+  <!-- БЛОК ФАЙЛОВ -->
+  <section id="files" class="cards-section">
+    <h2>MY FILES</h2>
+    <input id="search" class="search" type="text" placeholder="SEARCH...">
+    <div id="cards-grid" class="cards-grid"></div>
+  </section>
+
+  <hr class="line">
+
+  <!-- ПОДВАЛ -->
+  <footer class="footer">
+    <div>OUR APPS · ABOUT · CONTACTS</div>
+    <div>© EX8 SOFTWARE, WRITE US: MAIL@EX8.TECH</div>
+    <div>TERMS OF USE · PRIVACY POLICY</div>
+  </footer>
+
+  <!-- Логика сайта -->
+  <script src="script.js"></script>
+</body>
+</html>
