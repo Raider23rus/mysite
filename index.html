@@ -1,75 +1,20 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EX8 · HUB</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}:root{--bg:#000;--fg:#fff;--muted:#8a8a8a;--line:#2a2a2a;--card:#0a0a0a}body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}.hidden{display:none!important}.auth-screen{min-height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#111,#000 70%);padding:1rem}.auth-box{width:100%;max-width:400px;border:1px solid var(--line);padding:2.2rem;background:#050505;box-shadow:0 0 60px rgba(255,255,255,.04)}.auth-logo{font-family:"Press Start 2P",monospace;font-size:1.1rem;letter-spacing:1px;text-align:center}.auth-tabs{display:flex;gap:.5rem;margin:1.8rem 0 1.2rem}.tab{flex:1;background:none;border:1px solid var(--line);color:var(--muted);padding:.6rem;cursor:pointer;font-family:"Space Mono",monospace;font-size:.75rem;letter-spacing:1px;transition:.2s}.tab.active{color:var(--fg);border-color:var(--fg);background:rgba(255,255,255,.05)}#auth-form{display:flex;flex-direction:column;gap:.7rem}#auth-form input{background:#0a0a0a;border:1px solid var(--line);color:var(--fg);padding:.8rem;font-family:"Space Mono",monospace;font-size:.85rem;transition:.2s}#auth-form input:focus{outline:none;border-color:var(--fg)}.btn-primary{background:var(--fg);color:var(--bg);border:none;padding:.9rem;font-family:"Space Mono",monospace;font-weight:700;font-size:.8rem;letter-spacing:1px;cursor:pointer;transition:.2s}.btn-primary:hover{opacity:.8}.auth-note{color:var(--muted);font-size:.65rem;margin-top:1rem;text-align:center;font-family:"Space Mono",monospace}.topbar{display:flex;justify-content:space-between;align-items:center;padding:1.2rem 2.5rem;border-bottom:1px solid var(--line)}.topbar .logo{font-family:"Press Start 2P",monospace;font-size:1rem}.topbar-nav{display:flex;gap:2rem;font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:2px;color:var(--muted)}.topbar-nav span{cursor:pointer;transition:.2s}.topbar-nav span:hover{color:var(--fg)}.topbar-right{display:flex;align-items:center;gap:1rem}.current-user{color:var(--muted);font-family:"Space Mono",monospace;font-size:.7rem}.menu-btn{background:none;border:1px solid var(--line);color:var(--fg);font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:1px;padding:.4rem .8rem;cursor:pointer;transition:.2s}.menu-btn:hover{border-color:var(--fg);background:rgba(255,255,255,.05)}.hero{min-height:75vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:4rem 2rem}.hero .iam{font-family:"Space Mono",monospace;font-size:.65rem;letter-spacing:4px;color:var(--muted);margin-bottom:1.2rem}.hero h1{font-family:"Press Start 2P",monospace;font-size:clamp(2rem,7vw,5rem);line-height:1.3;letter-spacing:2px;margin-bottom:1.2rem;text-shadow:0 0 30px rgba(255,255,255,.08)}.hero .subtitle{font-family:"Space Mono",monospace;font-size:.75rem;letter-spacing:3px;color:var(--muted);margin-bottom:2rem}.hero-actions{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center}.btn-outline{border:1px solid var(--fg);color:var(--fg);padding:.7rem 1.5rem;text-decoration:none;font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:2px;transition:.2s}.btn-outline:hover{background:var(--fg);color:var(--bg)}.side-left,.side-right{position:fixed;bottom:2rem;font-family:"Space Mono",monospace;font-size:.65rem;letter-spacing:3px;color:var(--muted);writing-mode:vertical-rl;z-index:1;pointer-events:none;opacity:.7}.side-left{left:1.5rem;transform:rotate(180deg)}.side-right{right:1.5rem}.section{max-width:1200px;margin:0 auto;padding:4rem 2rem;position:relative}.section-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:2rem;border-bottom:1px solid var(--line);padding-bottom:1rem}.section-head h2{font-family:"Press Start 2P",monospace;font-size:1rem;letter-spacing:1px}.section-head .count{font-family:"Space Mono",monospace;font-size:.65rem;color:var(--muted);letter-spacing:2px}.search{width:100%;background:#0a0a0a;border:1px solid var(--line);color:var(--fg);padding:.8rem 1rem;font-family:"Space Mono",monospace;font-size:.8rem;margin-bottom:2rem;transition:.2s}.search:focus{outline:none;border-color:var(--fg)}.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}.card{border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--fg);transition:.25s;overflow:hidden;display:flex;flex-direction:column}.card:hover{border-color:var(--fg);transform:translateY(-4px);box-shadow:0 10px 30px rgba(255,255,255,.05)}.card-thumb{height:120px;background:linear-gradient(135deg,#111,#000);display:flex;align-items:center;justify-content:center;font-family:"Press Start 2P",monospace;font-size:1.4rem;color:#444;border-bottom:1px solid var(--line)}.card-body{padding:1rem}.card-body h3{font-family:"Space Mono",monospace;font-size:.85rem;font-weight:700;margin-bottom:.4rem}.card-body p{color:var(--muted);font-family:"Space Mono",monospace;font-size:.7rem;line-height:1.4}.footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:1.5rem 2.5rem;color:var(--muted);font-family:"Space Mono",monospace;font-size:.65rem;border-top:1px solid var(--line);letter-spacing:1px}@media(max-width:720px){.topbar{padding:1rem 1.2rem}.topbar-nav{display:none}.side-left,.side-right{display:none}.hero{min-height:65vh}.section{padding:2.5rem 1.2rem}}
+</style>
 </head>
 <body>
-
-  <!-- ЭКРАН АВТОРИЗАЦИИ / РЕГИСТРАЦИИ -->
-  <div id="auth-screen" class="auth-screen">
-    <div class="auth-box">
-      <div class="auth-logo">Merzoff</div>
-
-      <div class="auth-tabs">
-        <button id="tab-login" class="tab active">LOGIN</button>
-        <button id="tab-register" class="tab">REGISTER</button>
-      </div>
-
-      <form id="auth-form">
-        <input id="auth-user" type="text" placeholder="USERNAME" required>
-        <input id="auth-pass" type="password" placeholder="PASSWORD" required>
-        <button type="submit" class="btn-primary">ENTER ↗</button>
-      </form>
-
-      <p class="auth-note">demo auth · данные локально</p>
-    </div>
-  </div>
-
-  <!-- САЙТ -->
-  <div id="site" class="hidden">
-
-    <header class="topbar">
-      <div class="logo">Merzoff</div>
-      <div class="topbar-nav">
-        <span>PROJECTS</span>
-      </div>
-      <div class="topbar-right">
-        <span id="current-user" class="current-user"></span>
-        <button id="logout-btn" class="menu-btn">LOGOUT</button>
-      </div>
-    </header>
-
-    <section class="hero">
-      <div class="iam">I AM</div>
-      <h1>HARUN<br>Merzoff</h1>
-      <div class="subtitle">UI/UX DESIGNER · DEVELOPER · HUB</div>
-      <div class="hero-actions">
-        <a href="#files" class="btn-outline">BROWSE FILES ↗</a>
-      </div>
-    </section>
-
-    <div class="side-left">SCROLL — 01/03</div>
-    <div class="side-right">© 1990</div>
-
-    <section id="files" class="section">
-      <div class="section-head">
-        <h2>MY FILES</h2>
-        <span class="count">[ <span id="files-count">0</span> ITEMS ]</span>
-      </div>
-      <input id="search" class="search" type="text" placeholder="SEARCH...">
-      <div id="cards-grid" class="cards-grid"></div>
-    </section>
-
-    <footer class="footer">
-      <div>© Merzoff SOFTWARE · dev@aqodix.ru</div>
-      <div>TERMS OF USE · PRIVACY POLICY</div>
-    </footer>
-  </div>
-
-  <script type="module" src="js/main.js"></script>
+<div id="auth-screen" class="auth-screen"><div class="auth-box"><div class="auth-logo">EX8</div><div class="auth-tabs"><button id="tab-login" class="tab active">LOGIN</button><button id="tab-register" class="tab">REGISTER</button></div><form id="auth-form"><input id="auth-user" type="text" placeholder="USERNAME" required><input id="auth-pass" type="password" placeholder="PASSWORD" required><button type="submit" class="btn-primary">ENTER ↗</button></form><p class="auth-note">demo auth · данные локально</p></div></div>
+<div id="site" class="hidden"><header class="topbar"><div class="logo">EX8</div><div class="topbar-nav"><span>PROJECTS</span><span>CONTACT</span></div><div class="topbar-right"><span id="current-user" class="current-user"></span><button id="logout-btn" class="menu-btn">LOGOUT</button></div></header><section class="hero"><div class="iam">I AM</div><h1>HARUN<br>EX8</h1><div class="subtitle">UI/UX DESIGNER · DEVELOPER · HUB</div><div class="hero-actions"><a href="#files" class="btn-outline">BROWSE FILES ↗</a></div></section><div class="side-left">SCROLL — 01/03</div><div class="side-right">© 2025</div><section id="files" class="section"><div class="section-head"><h2>MY FILES</h2><span class="count">[ <span id="files-count">0</span> ITEMS ]</span></div><input id="search" class="search" type="text" placeholder="SEARCH..."><div id="cards-grid" class="cards-grid"></div></section><footer class="footer"><div>OUR APPS · ABOUT · CONTACTS</div><div>© EX8 SOFTWARE · MAIL@EX8.TECH</div><div>TERMS OF USE · PRIVACY POLICY</div></footer></div>
+<script>
+const U="ex8_users",C="ex8_current";function g(){return JSON.parse(localStorage.getItem(U)||"{}")}function s(e){localStorage.setItem(U,JSON.stringify(e))}function gu(){return localStorage.getItem(C)}function lo(){localStorage.removeItem(C)}function rg(e,t){const n=g();if(n[e])return{ok:!1,error:"Пользователь уже существует"};n[e]=t;s(n);return{ok:!0}}function lg(e,t){const n=g();if(n[e]!==t)return{ok:!1,error:"Неверный логин или пароль"};localStorage.setItem(C,e);return{ok:!0}}const L=[{title:"VPN 1",desc:"Основной",url:"https://example.com",tag:"vpn"},{title:"Профиль",desc:"Мой профиль",url:"https://example.com",tag:"profile"},{title:"Пресет",desc:"Конфиг",url:"https://example.com",tag:"preset"},{title:"VPN 2",desc:"Резервный",url:"https://example.com",tag:"vpn"}];const as=document.getElementById("auth-screen"),st=document.getElementById("site"),af=document.getElementById("auth-form"),au=document.getElementById("auth-user"),ap=document.getElementById("auth-pass"),tb=document.querySelectorAll(".tab"),cu=document.getElementById("current-user"),lb=document.getElementById("logout-btn"),cg=document.getElementById("cards-grid"),se=document.getElementById("search"),fc=document.getElementById("files-count");let m="login";tb.forEach(e=>e.addEventListener("click",()=>{tb.forEach(t=>t.classList.remove("active"));e.classList.add("active");m=e.id==="tab-login"?"login":"register"}));af.addEventListener("submit",e=>{e.preventDefault();const t=au.value.trim(),n=ap.value.trim();if(!t||!n)return;if(m==="register"){const r=rg(t,n);if(!r.ok)return alert(r.error);alert("Зарегистрирован. Теперь войди.");document.getElementById("tab-login").click()}else{const r=lg(t,n);if(!r.ok)return alert(r.error);ss()}});function ss(){as.classList.add("hidden");st.classList.remove("hidden");cu.textContent=gu()||"";render(L)}lb.addEventListener("click",()=>{lo();st.classList.add("hidden");as.classList.remove("hidden");af.reset()});function render(e){fc.textContent=e.length;cg.innerHTML=e.map(i=>`<a class="card" href="${i.url}" target="_blank" rel="noopener"><div class="card-thumb">${i.title.slice(0,2).toUpperCase()}</div><div class="card-body"><h3>${i.title}</h3><p>${i.desc}</p></div></a>`).join("")}se.addEventListener("input",()=>{const q=se.value.toLowerCase();render(L.filter(l=>l.title.toLowerCase().includes(q)||l.desc.toLowerCase().includes(q)||l.tag.toLowerCase().includes(q)))});if(gu())ss();
+</script>
 </body>
 </html>
