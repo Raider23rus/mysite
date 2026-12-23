@@ -168,7 +168,6 @@ body {
   background: rgba(255,255,255,0.05);
 }
 
-/* HERO */
 .hero {
   min-height: 75vh;
   display: flex;
@@ -228,7 +227,6 @@ body {
   color: var(--bg);
 }
 
-/* SIDE DECOR — теперь не налезают */
 .side-left, .side-right {
   position: fixed;
   bottom: 2rem;
@@ -237,15 +235,12 @@ body {
   letter-spacing: 3px;
   color: var(--muted);
   writing-mode: vertical-rl;
-  z-index: 1;
-  pointer-events: none;
-  opacity: 0.7;
+  z-index: 5;
 }
 
 .side-left { left: 1.5rem; transform: rotate(180deg); }
 .side-right { right: 1.5rem; }
 
-/* SECTIONS */
 .section {
   max-width: 1200px;
   margin: 0 auto;
@@ -257,7 +252,7 @@ body {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
   border-bottom: 1px solid var(--line);
   padding-bottom: 1rem;
 }
@@ -313,14 +308,14 @@ body {
 }
 
 .card-thumb {
-  height: 120px;
+  height: 140px;
   background: linear-gradient(135deg, #111, #000);
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: 'Press Start 2P', monospace;
-  font-size: 1.4rem;
-  color: #444;
+  font-size: 1.5rem;
+  color: #333;
   border-bottom: 1px solid var(--line);
 }
 
@@ -353,7 +348,6 @@ body {
   letter-spacing: 1px;
 }
 
-/* Мобилка */
 @media (max-width: 720px) {
   .topbar { padding: 1rem 1.2rem; }
   .topbar-nav { display: none; }
