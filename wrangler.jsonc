@@ -13,7 +13,7 @@
   "kv_namespaces": [
     {
       "binding": "USERS_KV",
-      "id": "8a48c598-8477-4378-97d5-800750607d55"
+      "id": "USERS_KV"
     }
   ]
 }
