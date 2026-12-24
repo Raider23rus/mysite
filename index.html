@@ -21,7 +21,19 @@
       </div>
 
       <form id="auth-form">
-        <input id="auth-user" type="text" placeholder="USERNAME" required>
+        <input
+          id="auth-user"
+          type="text"
+          placeholder="USERNAME"
+          required
+          minlength="3"
+          maxlength="20"
+          pattern="[A-Za-z][A-Za-z0-9_-]{2,19}"
+          title="3–20 символов: латинские буквы, цифры, _ или -, первый символ — буква"
+          autocapitalize="off"
+          autocorrect="off"
+          spellcheck="false"
+        >
         <input id="auth-pass" type="password" placeholder="PASSWORD" required>
         <button type="submit" class="btn-primary">ENTER ↗</button>
       </form>
