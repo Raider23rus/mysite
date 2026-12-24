@@ -12,8 +12,8 @@
   },
   "kv_namespaces": [
     {
-      "binding": "USERS_KV",
-      "id": "1e8b71e0ebe34c51a8a91a00a563965a"
+      "binding": "mydata",
+      "id": "410293c2-e845-4794-b35e-e5b960d98abe"
     }
   ]
 }
