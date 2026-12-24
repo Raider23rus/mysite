@@ -1,5 +1,5 @@
 import { links } from "./data.js";
-import { getCurrentUser, login, register, logout } from "./auth.js";
+import { getCurrentUser, fetchCurrentUser, login, register, logout } from "./auth.js";
 import { initCards } from "./cards.js";
 
 const authScreen = document.getElementById("auth-screen");
@@ -24,19 +24,19 @@ tabs.forEach(tab => {
   });
 });
 
-authForm.addEventListener("submit", e => {
+authForm.addEventListener("submit", async e => {
   e.preventDefault();
   const user = authUser.value.trim();
   const pass = authPass.value.trim();
   if (!user || !pass) return;
 
   if (mode === "register") {
-    const res = register(user, pass);
+    const res = await register(user, pass);
     if (!res.ok) return alert(res.error);
     alert("Зарегистрирован. Теперь войди.");
     document.getElementById("tab-login").click();
   } else {
-    const res = login(user, pass);
+    const res = await login(user, pass);
     if (!res.ok) return alert(res.error);
     showSite();
   }
@@ -49,13 +49,14 @@ function showSite() {
   initCards(links, cardsGrid, searchEl, filesCountEl);
 }
 
-logoutBtn.addEventListener("click", () => {
-  logout();
+logoutBtn.addEventListener("click", async () => {
+  await logout();
   site.classList.add("hidden");
   authScreen.classList.remove("hidden");
   authForm.reset();
 });
 
-if (getCurrentUser()) {
-  showSite();
-}
+(async () => {
+  const activeUser = await fetchCurrentUser();
+  if (activeUser) showSite();
+})();
